@@ -1,0 +1,7 @@
+# Android binaries (attach to GitHub Releases instead of committing)
+*.apk
+
+# macOS / OS files
+.DS_Store
+._*
+Thumbs.db
